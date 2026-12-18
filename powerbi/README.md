@@ -2,7 +2,8 @@
 
 Dashboard en Power BI con datos de Kaggle - Sample Superstore (2014-2017)
 
-![Dashboard](../images/dashboard.png)
+<img width="1458" height="821" alt="Screenshot 2026-12-18 201701" src="https://github.com/user-attachments/assets/4e8e61d2-19a2-47eb-95da-ad2d9357b920" />
+
 
 ## Resultados generales
 - Total Sales: 2.30M
